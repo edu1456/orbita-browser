@@ -38,9 +38,9 @@ Bloqueador turbinado embutido no núcleo do navegador, sem precisar de extensão
 - Nenhuma página abre sem a sua permissão: pop-up, popunder e redirecionamento de anúncio sem o seu toque são barrados, e página que só existe para propaganda nem carrega
 - Bloqueio por site, com ligar e desligar honesto, e diagnóstico do que foi bloqueado
 
-## Temas
+## Tema preto AMOLED
 
-Tema claro, escuro e preto AMOLED de verdade, aplicados em barras, página inicial, menus, configurações, diálogos e no painel do bloqueador. Trocar vale na hora e fica guardado ao reabrir. Os controles sobre o vídeo continuam claros em qualquer tema, para não sumirem na imagem.
+Somente preto AMOLED, no aplicativo inteiro: barras, página inicial, menus, configurações, diálogos e painel do bloqueador. Sem tema branco. Os controles sobre o vídeo continuam claros para não sumirem na imagem, e os sites podem ser escurecidos automaticamente.
 
 ## Tradução de páginas
 
