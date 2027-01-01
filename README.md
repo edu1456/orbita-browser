@@ -2,6 +2,18 @@
 
 Navegador Android pessoal, feito sob medida para assistir a vídeos online com conforto e navegar sem propaganda empurrada. Este repositório guarda apenas os APKs oficiais para download e atualização automática. O código-fonte não fica aqui.
 
+## Como ele é
+
+<p align="center">
+  <img src="prints/01-inicio.png" width="240" alt="Tela inicial do Órbita Browser">
+  <img src="prints/02-navegando-bloqueador.png" width="240" alt="Navegando com o contador do bloqueador no topo">
+  <img src="prints/04-configuracoes.png" width="240" alt="Configurações e atualizações">
+</p>
+
+<p align="center">
+  <img src="prints/03-player.png" width="720" alt="Player de vídeo próprio do Órbita Browser">
+</p>
+
 ## Baixar e instalar
 
 A versão mais recente fica sempre na página de lançamentos:
