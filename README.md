@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <strong><big>Assista a vídeos e navegue na internet com segurança e estabilidade</big></strong>
+</p>
+
+<p align="center">
   <a href="https://github.com/edu1456/orbita-browser/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/edu1456/orbita-browser?style=for-the-badge&color=7c3aed&label=vers%C3%A3o"></a>
   <a href="https://github.com/edu1456/orbita-browser/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/edu1456/orbita-browser/total?style=for-the-badge&color=111111&label=downloads"></a>
   <img alt="Android" src="https://img.shields.io/badge/Android-APK-3ddc84?style=for-the-badge&logo=android&logoColor=white">
