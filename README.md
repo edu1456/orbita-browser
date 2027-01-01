@@ -2,18 +2,6 @@
 
 Navegador Android pessoal, feito sob medida para assistir a vídeos online com conforto e navegar sem propaganda empurrada. Este repositório guarda apenas os APKs oficiais para download e atualização automática. O código-fonte não fica aqui.
 
-## Como ele é
-
-<p align="center">
-  <img src="prints/01-inicio.png" width="240" alt="Tela inicial do Órbita Browser">
-  <img src="prints/02-navegando-bloqueador.png" width="240" alt="Navegando com o contador do bloqueador no topo">
-  <img src="prints/04-configuracoes.png" width="240" alt="Configurações e atualizações">
-</p>
-
-<p align="center">
-  <img src="prints/03-player.png" width="720" alt="Player de vídeo próprio do Órbita Browser">
-</p>
-
 ## Baixar e instalar
 
 A versão mais recente fica sempre na página de lançamentos:
@@ -38,14 +26,21 @@ O coração do Órbita é o player. Em vez de depender do player de cada site, e
 - Legendas com ligar e desligar de verdade, escolha de qualidade e de velocidade
 - A posição continua de onde parou ao entrar no player e volta para a página ao sair, sem os dois tocando ao mesmo tempo
 
-## Bloqueador de anúncios
+## Bloqueador de anúncios extenso
 
-Bloqueador turbinado embutido no núcleo do navegador, sem precisar de extensão:
+Bloqueador turbinado embutido no núcleo do navegador, sem precisar de extensão, no estilo do uBlock Origin:
 
-- Dezenas de listas de filtros, incluindo listas brasileiras, atualizáveis pelo próprio aplicativo
+- Catálogo com 34 listas de filtros (EasyList, EasyPrivacy, AdGuard, uBlock, listas brasileiras e contra malware, entre outras), 24 ligadas por padrão somando 337.772 regras ativas, atualizáveis pelo próprio aplicativo
+- Listas personalizadas por endereço, além dos seus próprios filtros escritos à mão
+- Regras dinâmicas e interruptores por site, como desligar os scripts de um site específico, esconder avisos de cookies ou barrar fontes remotas
+- Scriptlets contra anti-bloqueio, pop-up e redirecionamento de anúncio
 - Contador de bloqueios no topo, junto à barra de endereço, com selo numérico igual ao dos navegadores grandes
 - Nenhuma página abre sem a sua permissão: pop-up, popunder e redirecionamento de anúncio sem o seu toque são barrados, e página que só existe para propaganda nem carrega
 - Bloqueio por site, com ligar e desligar honesto, e diagnóstico do que foi bloqueado
+
+## Temas
+
+Tema claro, escuro e preto AMOLED de verdade, aplicados em barras, página inicial, menus, configurações, diálogos e no painel do bloqueador. Trocar vale na hora e fica guardado ao reabrir. Os controles sobre o vídeo continuam claros em qualquer tema, para não sumirem na imagem.
 
 ## Tradução de páginas
 
@@ -60,10 +55,6 @@ Bloqueador turbinado embutido no núcleo do navegador, sem precisar de extensão
 - Permissões por site (câmera, microfone, localização e notificações), sempre perguntando antes
 - Proteção contra rastreamento e cookies de terceiros
 - Sem telemetria, sem conta, sem sincronização com nuvem de terceiros
-
-## VPN só do navegador
-
-Cliente WireGuard embutido: você importa a sua configuração e a VPN protege apenas o Órbita Browser, sem mexer no resto do celular. Importação por arquivo, QR code ou texto colado, com chave guardada cifrada no aparelho.
 
 ## Aviso
 
