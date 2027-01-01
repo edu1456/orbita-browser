@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="#-baixar-e-instalar">Baixar</a> ·
+  <a href="#-requisitos-para-instalar">Requisitos</a> ·
   <a href="#-como-ele-é">Como ele é</a> ·
   <a href="#-player-de-vídeo-próprio">Player</a> ·
   <a href="#-bloqueador-de-anúncios">Bloqueador</a> ·
@@ -44,24 +45,73 @@ Depois de instalado, você não precisa voltar aqui: o próprio Órbita verifica
 
 Cada atualização instala por cima da anterior, mantendo favoritos, configurações e dados — e o aplicativo só aceita atualização assinada com a mesma chave da versão instalada.
 
+## ✅ Requisitos para instalar
+
+- 📱 **Android 10 ou mais novo** (o aplicativo exige no mínimo o Android 10)
+- 💾 **Espaço livre:** o arquivo de instalação tem cerca de **32 MB**. Deixe espaço extra para o cache, as listas do bloqueador e os vídeos que você baixar; o tradutor de inglês no aparelho, se você baixar, ocupa cerca de **36 MB** a mais
+- 🧠 **Memória:** recomendado aparelho com **4 GB de RAM ou mais**, para o bloqueador com 34 listas e o player rodarem folgados
+- 🌐 **Internet:** necessária para navegar, baixar e atualizar o aplicativo e as listas do bloqueador, e para traduzir idiomas que não são inglês (o inglês é traduzido no próprio aparelho, depois de baixar o modelo uma vez)
+- 🔧 **Android System WebView atualizado** pela loja do aparelho, porque é ele o motor de navegação
+- ⬇️ **Permissão para instalar aplicativos:** na primeira instalação e nas atualizações automáticas, o Android pede autorização para instalar o APK; é um toque seu, uma vez só para o Órbita
+- 🔔 **Notificações (opcional):** para o aviso de versão nova e para controlar o vídeo em segundo plano
+
 ## 📱 Como ele é
 
 <p align="center">
   <img src="prints/01-inicio.png" width="240" alt="Tela inicial do Órbita Browser">
-  <img src="prints/02-navegando-bloqueador.png" width="240" alt="Navegando com o contador do bloqueador no topo">
-  <img src="prints/04-configuracoes.png" width="240" alt="Configurações e atualizações">
+  <img src="prints/02-navegando-bloqueador.png" width="240" alt="Navegando com contador do bloqueador do Órbita Browser">
+  <img src="prints/04-configuracoes.png" width="240" alt="Configurações por categorias do Órbita Browser">
 </p>
 
 <p align="center">
-  <em>Tela inicial · contador do bloqueador no topo · configurações em preto AMOLED</em>
+  <em>Tela inicial · Navegando com contador do bloqueador · Configurações por categorias</em>
 </p>
 
 <p align="center">
-  <img src="prints/03-player.png" width="760" alt="Player de vídeo próprio do Órbita Browser">
+  <img src="prints/05-boas-vindas.png" width="240" alt="Boas-vindas do Órbita Browser">
+  <img src="prints/06-novidades.png" width="240" alt="O que há de novo do Órbita Browser">
+  <img src="prints/07-painel-bloqueador.png" width="240" alt="Painel do bloqueador do Órbita Browser">
 </p>
 
 <p align="center">
-  <em>O player próprio: controles discretos, busca precisa e nada da página atrás</em>
+  <em>Boas-vindas · O que há de novo · Painel do bloqueador</em>
+</p>
+
+<p align="center">
+  <img src="prints/08-menu.png" width="240" alt="Menu do Órbita Browser">
+  <img src="prints/09-abas.png" width="240" alt="Abas do Órbita Browser">
+  <img src="prints/10-traducao.png" width="240" alt="Tradução de página do Órbita Browser">
+</p>
+
+<p align="center">
+  <em>Menu · Abas · Tradução de página</em>
+</p>
+
+<p align="center">
+  <img src="prints/11-downloads.png" width="240" alt="Downloads do Órbita Browser">
+  <img src="prints/12-player-em-pe.png" width="240" alt="Player em pé do Órbita Browser">
+  <img src="prints/13-janela-flutuante.png" width="240" alt="Janela flutuante do Órbita Browser">
+</p>
+
+<p align="center">
+  <em>Downloads · Player em pé · Janela flutuante</em>
+</p>
+
+<p align="center">
+  <img src="prints/14-modo-secreto.png" width="240" alt="Modo Secreto do Órbita Browser">
+  <img src="prints/15-atualizacoes.png" width="240" alt="Atualizações do Órbita Browser">
+</p>
+
+<p align="center">
+  <em>Modo Secreto · Atualizações</em>
+</p>
+
+<p align="center">
+  <img src="prints/03-player.png" width="760" alt="Player de vídeo próprio do Órbita Browser em tela cheia">
+</p>
+
+<p align="center">
+  <em>O player próprio em tela cheia: controles discretos, busca precisa e nada da página atrás</em>
 </p>
 
 ## ▶️ Player de vídeo próprio
