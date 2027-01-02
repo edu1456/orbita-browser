@@ -144,7 +144,7 @@ Turbinado e embutido no núcleo, sem precisar de extensão:
 |---|---|
 | 📱 Android | **Android 10 ou mais novo** |
 | 💾 Espaço livre | Cerca de **32 MB** para instalar, mais espaço para cache, listas e vídeos baixados; o tradutor de inglês no aparelho, se baixar, ocupa cerca de **36 MB** a mais |
-| 🧠 Memória | Recomendado **4 GB de RAM ou mais** |
+| 🧠 Memória | Mínimo **2 GB de RAM**; recomendado **4 GB ou mais** para uso ideal |
 | 🌐 Internet | Para navegar, atualizar e traduzir idiomas que não são inglês |
 | 🔧 Motor de navegação | **Android System WebView** atualizado pela loja do aparelho |
 | ⬇️ Permissão | Autorizar a instalação de aplicativos, uma vez, para instalar e atualizar |
